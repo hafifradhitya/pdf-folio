@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 113 64" fill="none">
+  <defs>
+    <linearGradient id="folio-pd-front" x1="12" y1="12" x2="60" y2="52" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3F3F46" />
+      <stop offset="55%" stop-color="#18181B" />
+      <stop offset="100%" stop-color="#09090B" />
+    </linearGradient>
+    <pattern id="folio-pd-texture" width="4.5" height="4.5" patternUnits="userSpaceOnUse" patternTransform="rotate(35)">
+      <line x1="0" y1="0" x2="0" y2="4.5" stroke="#FFFFFF" stroke-opacity="0.28" stroke-width="1.2" />
+    </pattern>
+    <linearGradient id="folio-f-front" x1="14" y1="12" x2="46" y2="50" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FF5A4E" />
+      <stop offset="55%" stop-color="#E11D48" />
+      <stop offset="100%" stop-color="#BE123C" />
+    </linearGradient>
+    <linearGradient id="folio-f-depth" x1="16" y1="16" x2="52" y2="54" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#881337" />
+      <stop offset="100%" stop-color="#3B0718" />
+    </linearGradient>
+  </defs>
+  <g transform="translate(5.5 6.5) skewX(-9.5)" fill="#18181B" fill-opacity="0.14">
+    <path fill-rule="evenodd" d="M9 11L21.5 14H39C45.5 14 49 16.8 49 20L21.5 36V49.5L12 56V19L9 11ZM21.5 19.5H35.5C38.5 19.5 40 21 40 22.8L21.5 31.2V19.5Z" />
+    <path fill-rule="evenodd" d="M66.5 12L57 15.5V25L27.5 42C28 47.5 34 50 43.5 50H66.5V12ZM57 31V43.5H44C39.2 43.5 37 41.5 37 39.2L57 31Z" />
+  </g>
+  <g transform="translate(3.5 4) skewX(-9.5)" fill="#000000">
+    <path fill-rule="evenodd" d="M9 11L21.5 14H39C45.5 14 49 16.8 49 20L21.5 36V49.5L12 56V19L9 11ZM21.5 19.5H35.5C38.5 19.5 40 21 40 22.8L21.5 31.2V19.5Z" />
+    <path fill-rule="evenodd" d="M66.5 12L57 15.5V25L27.5 42C28 47.5 34 50 43.5 50H66.5V12ZM57 31V43.5H44C39.2 43.5 37 41.5 37 39.2L57 31Z" />
+  </g>
+  <g transform="translate(1.8 2) skewX(-9.5)" fill="#09090B">
+    <path fill-rule="evenodd" d="M9 11L21.5 14H39C45.5 14 49 16.8 49 20L21.5 36V49.5L12 56V19L9 11ZM21.5 19.5H35.5C38.5 19.5 40 21 40 22.8L21.5 31.2V19.5Z" />
+    <path fill-rule="evenodd" d="M66.5 12L57 15.5V25L27.5 42C28 47.5 34 50 43.5 50H66.5V12ZM57 31V43.5H44C39.2 43.5 37 41.5 37 39.2L57 31Z" />
+  </g>
+  <g transform="skewX(-9.5)" fill="url(#folio-pd-front)">
+    <path fill-rule="evenodd" d="M9 11L21.5 14H39C45.5 14 49 16.8 49 20L21.5 36V49.5L12 56V19L9 11ZM21.5 19.5H35.5C38.5 19.5 40 21 40 22.8L21.5 31.2V19.5Z" />
+    <path fill-rule="evenodd" d="M66.5 12L57 15.5V25L27.5 42C28 47.5 34 50 43.5 50H66.5V12ZM57 31V43.5H44C39.2 43.5 37 41.5 37 39.2L57 31Z" />
+  </g>
+  <g transform="skewX(-9.5)" fill="url(#folio-pd-texture)">
+    <path fill-rule="evenodd" d="M9 11L21.5 14H39C45.5 14 49 16.8 49 20L21.5 36V49.5L12 56V19L9 11ZM21.5 19.5H35.5C38.5 19.5 40 21 40 22.8L21.5 31.2V19.5Z" />
+    <path fill-rule="evenodd" d="M66.5 12L57 15.5V25L27.5 42C28 47.5 34 50 43.5 50H66.5V12ZM57 31V43.5H44C39.2 43.5 37 41.5 37 39.2L57 31Z" />
+  </g>
+  <g transform="translate(55 0)">
+    <path d="M25 12H50L44 21H27.5C26 21 25.5 22 25.2 23.5L24.3 28.5H43L37.5 37H22.8L20.5 50H11.5L17.5 18.5C18.3 14.3 21.2 12 25 12Z" transform="translate(5.5 6.5)" fill="#18181B" fill-opacity="0.14" />
+    <path d="M25 12H50L44 21H27.5C26 21 25.5 22 25.2 23.5L24.3 28.5H43L37.5 37H22.8L20.5 50H11.5L17.5 18.5C18.3 14.3 21.2 12 25 12Z" transform="translate(3.5 4)" fill="url(#folio-f-depth)" />
+    <path d="M25 12H50L44 21H27.5C26 21 25.5 22 25.2 23.5L24.3 28.5H43L37.5 37H22.8L20.5 50H11.5L17.5 18.5C18.3 14.3 21.2 12 25 12Z" transform="translate(1.8 2)" fill="#9F1239" />
+    <path d="M25 12H50L44 21H27.5C26 21 25.5 22 25.2 23.5L24.3 28.5H43L37.5 37H22.8L20.5 50H11.5L17.5 18.5C18.3 14.3 21.2 12 25 12Z" fill="url(#folio-f-front)" />
+  </g>
+</svg>
