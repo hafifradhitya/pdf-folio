@@ -1,0 +1,112 @@
+@import 'tailwindcss';
+
+@source '../js';
+
+@source not '../../src';
+@source not '../../storage';
+@source not '../../target';
+
+@theme {
+    --font-sans:
+        'Instrument Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
+        'Segoe UI Symbol', 'Noto Color Emoji';
+    --font-serif: 'Instrument Serif', ui-serif, Georgia, serif;
+    --font-display: 'Inter', ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+    :root {
+        --fd-primary: #E11D48;
+        --fd-primary-hover: #BE123C;
+        --fd-primary-light: #FFE4E6;
+        --fd-primary-glow: rgba(225, 29, 72, 0.12);
+
+        --fd-bg: #FFFFFF;
+        --fd-surface: #FAFAFA;
+        --fd-surface-raised: #FFF1F2;
+        --fd-border: #E4E4E7;
+        --fd-border-subtle: #F4F4F5;
+
+        --fd-text-primary: #18181B;
+        --fd-text-secondary: #52525B;
+        --fd-text-muted: #71717A;
+        --fd-text-accent: #E11D48;
+
+        --fd-gradient-cta: linear-gradient(135deg, #FF5A4E 0%, #E11D48 55%, #BE123C 100%);
+        --fd-shadow-btn: 0 4px 16px rgba(225, 29, 72, 0.28);
+        --fd-shadow-card-hover: 0 8px 30px rgba(225, 29, 72, 0.12), 0 0 0 1px rgba(225, 29, 72, 0.28);
+        --fd-shadow-elevated: 0 20px 50px rgba(24, 24, 27, 0.12);
+    }
+
+    html {
+        font-size: 17.5px;
+        scroll-behavior: smooth;
+        scrollbar-width: thin;
+        scrollbar-color: var(--fd-primary) var(--fd-bg);
+    }
+
+    ::-webkit-scrollbar {
+        width: 8px;
+        height: 8px;
+    }
+
+    ::-webkit-scrollbar-track {
+        background: var(--fd-bg);
+        border-radius: 9999px;
+    }
+
+    ::-webkit-scrollbar-thumb {
+        background: var(--fd-primary);
+        border-radius: 9999px;
+        border: 2px solid var(--fd-bg);
+    }
+
+    ::-webkit-scrollbar-thumb:hover {
+        background: var(--fd-primary-hover);
+    }
+
+    .folio-studio,
+    .folio-studio * {
+        scrollbar-width: thin;
+        scrollbar-color: rgba(161, 161, 170, 0.45) transparent;
+    }
+
+    .folio-studio ::-webkit-scrollbar {
+        width: 6px;
+        height: 6px;
+    }
+
+    .folio-studio ::-webkit-scrollbar-track {
+        background: transparent;
+    }
+
+    .folio-studio ::-webkit-scrollbar-thumb {
+        background: rgba(161, 161, 170, 0.45);
+        border-radius: 9999px;
+        border: 1px solid transparent;
+    }
+
+    .folio-studio ::-webkit-scrollbar-thumb:hover {
+        background: rgba(113, 113, 122, 0.65);
+    }
+}
+
+@keyframes fd-slide-progress {
+    from {
+        width: 0%;
+    }
+    to {
+        width: 100%;
+    }
+}
+
+@keyframes fd-slide-enter {
+    from {
+        opacity: 0;
+        transform: scale(1.025);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
